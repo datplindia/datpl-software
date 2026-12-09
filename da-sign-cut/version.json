@@ -1,8 +1,8 @@
 {
-  "version": "2.0.8",
+  "version": "2.0.9",
   "url": "https://apps.datpl.com/dl/datpl-software/raw/main/da-sign-cut/DA-Sign-Cut-Setup.exe",
-  "sha256": "b20333783f8b65bec5946f8b0fbc2b3cec07f061ac57c92789b4832d815f3b16",
+  "sha256": "0e49107d38ebfbfea7b5879e7d57631757b85b455101e2d01346e48702469a30",
   "page": "https://apps.datpl.com/software/?s=da-sign-cut",
-  "notes_hi": "• स्टिकर शीट: हर स्टिकर की संख्या डालिए, प्रिंट शीट अपने आप बनें\n• LED प्लानर: मॉड्यूल, स्ट्रिप, SMPS और खर्च\n• डॉकर के अंदर अपडेट\n• एक के ऊपर एक लाइन हटाना, PLT एक्सपोर्ट",
-  "notes_en": "• Sticker sheets: type the quantity of each sticker, print sheets are made for you\n• LED planner: modules, strip, power supply and cost\n• Updates inside the docker\n• Removes overlapping lines, PLT export"
+  "notes_hi": "• बॉक्स = टुकड़ों का साइज़ (सिर्फ कटिंग वाला हिस्सा), शीट साइज़ खाली भी छोड़ सकते हैं\n• अक्षर अब उल्टे (180°) नहीं घूमते\n• स्टिकर शीट, LED प्लानर, डॉकर के अंदर अपडेट",
+  "notes_en": "• Box = size of the pieces (cut area only); the sheet size may be left empty\n• Letters are no longer turned upside down\n• Sticker sheets, LED planner, updates inside the docker"
 }

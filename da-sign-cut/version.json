@@ -1,7 +1,7 @@
 {
   "version": "2.0.10",
   "url": "https://apps.datpl.com/dl/datpl-software/raw/main/da-sign-cut/DA-Sign-Cut-Setup.exe",
-  "sha256": "3f64cbfb22271404da0af90812506922b3dbd249e08223968ee5f73b3559f3fd",
+  "sha256": "e25a458725fa338951dbceea5a4cf3b2e9718072786fdee208f38dcae5455af6",
   "page": "https://apps.datpl.com/software/?s=da-sign-cut",
   "notes_hi": "",
   "notes_en": "• LED planner: modules are drawn at their real size (2 inch, 3 inch or your own size), only where the whole module fits\n• Box = size of the pieces (cut area only); the sheet size may be left empty\n• Letters are no longer turned upside down\n• All text in English"

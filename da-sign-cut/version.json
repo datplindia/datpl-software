@@ -1,0 +1,8 @@
+{
+  "version": "2.0.7",
+  "url": "https://apps.datpl.com/dl/datpl-software/raw/main/da-sign-cut/DA-Sign-Cut-Setup.exe",
+  "sha256": "81d0a3b4f354cae8f6e324d7a093a174b4b447397a98bd3346783ebd368e6260",
+  "page": "https://apps.datpl.com/software/?s=da-sign-cut",
+  "notes_hi": "• LED प्लानर: मॉड्यूल, स्ट्रिप, SMPS और खर्च\n• डॉकर के अंदर अपडेट\n• एक के ऊपर एक लाइन हटाना, PLT एक्सपोर्ट\n• शीट पहले पेज पर बॉक्स में, फिर एक्सपोर्ट",
+  "notes_en": "• LED planner: modules, strip, power supply and cost\n• Updates inside the docker\n• Removes overlapping lines, PLT export\n• Sheets shown in boxes on the page first, then export"
+}

@@ -10,6 +10,7 @@ A docker inside CorelDRAW (X7 and newer, 64-bit Windows): colour sheets for acry
 - `version.json` is read by the docker to offer updates – keep `sha256` correct for every new Setup.
 
 ## Changelog
+- **2.0.13** – Cost tab (3D letter job): saved prices for acrylic, WPC 8/10/12 mm, LED module/strip, power supply, aluminium channel per ft, labour, profit; report + CSV per letter.
 - **2.0.12** – LED modules: presets 2 in, 3 in, 2×2 in, 2.5×2.5 in, custom; modules drawn at real size and turned to follow the stroke (centre line first, any angle).
 - **2.0.11** – Colours: sheet size optional; empty size = smallest box per colour (true-shape nesting at several widths, 0°/90° turns, smallest area wins; design kept as it is when that is as small).
 - **2.0.9** – Colours: "Box = size of the pieces" (sheet box as big as the cut area, sheet size optional); nesting no longer turns letters upside down.

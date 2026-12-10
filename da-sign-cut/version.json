@@ -1,8 +1,8 @@
 {
-  "version": "2.0.12",
+  "version": "2.0.13",
   "url": "https://apps.datpl.com/dl/datpl-software/raw/main/da-sign-cut/DA-Sign-Cut-Setup.exe",
-  "sha256": "3d65f2ee3fc7b52fdd036e40b8404bf4f7f1eabb6e4053e1e1b68ee1d32f5944",
+  "sha256": "a3c227b5fe11329924abba967ce05230fb35f677160f2d3a5d4843f15ed13264",
   "page": "https://apps.datpl.com/software/?s=da-sign-cut",
   "notes_hi": "",
-  "notes_en": "• LED modules at their real size: 2 inch, 3 inch, 2 x 2 inch, 2.5 x 2.5 inch or your own size\n• Modules turn to follow the letter, so an S gets modules along its curve\n• Colours: the sheet size is optional. Leave it empty and each colour is packed into the smallest box\n• All text in English"
+  "notes_en": "• New Cost tab: cost of a 3D letter job – acrylic and WPC in sq ft, LED, power supply, aluminium channel length, labour and profit\n• LED modules at their real size (2 inch, 3 inch, 2 x 2 inch, 2.5 x 2.5 inch) and turned to follow the letter\n• Colours: the sheet size is optional – empty means the smallest box"
 }

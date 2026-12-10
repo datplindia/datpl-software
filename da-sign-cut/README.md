@@ -10,6 +10,7 @@ A docker inside CorelDRAW (X7 and newer, 64-bit Windows): colour sheets for acry
 - `version.json` is read by the docker to offer updates – keep `sha256` correct for every new Setup.
 
 ## Changelog
+- **2.0.11** – Colours: sheet size optional; empty size = smallest box per colour (true-shape nesting at several widths, 0°/90° turns, smallest area wins; design kept as it is when that is as small).
 - **2.0.9** – Colours: "Box = size of the pieces" (sheet box as big as the cut area, sheet size optional); nesting no longer turns letters upside down.
 - **2.0.8** – Stickers tab: quantity per sticker → print sheets (12×18 in, 13×19 in, A3, A4, custom) made as new pages, optional cut lines.
 - **2.0.7** – LED planner; update check inside the docker; overlapping-line removal; PLT export; sheets shown in boxes on the page, then "Export?" (DXF / PLT).

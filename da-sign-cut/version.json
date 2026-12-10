@@ -1,8 +1,8 @@
 {
-  "version": "2.0.14",
+  "version": "2.0.15",
   "url": "https://apps.datpl.com/dl/datpl-software/raw/main/da-sign-cut/DA-Sign-Cut-Setup.exe",
-  "sha256": "26abe72f4a62e18141ca29b8e7bcbed9a3d1b078a14f102aa2460ff5a2e404fc",
+  "sha256": "dd9118868ab54b07b8cd31238d292bcc519aa73f136fa1031a57781f574e205b",
   "page": "https://apps.datpl.com/software/?s=da-sign-cut",
   "notes_hi": "",
-  "notes_en": "• New Cost tab: cost of a 3D letter job – acrylic and WPC in sq ft, LED, power supply, aluminium channel in metres, labour and profit\n• Power supply: type the price of each SMPS size; the right size is picked for you\n• LED modules at their real size and turned to follow the letter\n• Colours: the sheet size is optional – empty means the smallest box"
+  "notes_en": "• Plans: your licence shows the tabs of your plan (Basic, CNC, LED or Pro)\n• New Cost tab: cost of a 3D letter job – acrylic, WPC, LED, SMPS, aluminium channel in metres\n• LED modules at their real size and turned to follow the letter\n• Colours: the sheet size is optional – empty means the smallest box"
 }

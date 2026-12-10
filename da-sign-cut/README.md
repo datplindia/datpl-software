@@ -10,6 +10,7 @@ A docker inside CorelDRAW (X7 and newer, 64-bit Windows): colour sheets for acry
 - `version.json` is read by the docker to offer updates – keep `sha256` correct for every new Setup.
 
 ## Changelog
+- **2.0.15** – Plans: the licence token's tab list (`f`) decides which tabs show (Licence tab always); licences without a list show every tab; plan name in the header.
 - **2.0.14** – Cost tab: channel in metres (outside + holes); SMPS price list per size (24…1000 W, 12 V) instead of price per watt, smallest fitting SMPS (several of the biggest when needed); LED tab uses the same list.
 - **2.0.13** – Cost tab (3D letter job): saved prices for acrylic, WPC 8/10/12 mm, LED module/strip, power supply, aluminium channel per ft, labour, profit; report + CSV per letter.
 - **2.0.12** – LED modules: presets 2 in, 3 in, 2×2 in, 2.5×2.5 in, custom; modules drawn at real size and turned to follow the stroke (centre line first, any angle).

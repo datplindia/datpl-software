@@ -1,8 +1,8 @@
 {
-  "version": "2.0.9",
+  "version": "2.0.15",
   "url": "https://apps.datpl.com/dl/datpl-software/raw/main/da-sign-cut/DA-Sign-Cut-Setup.exe",
-  "sha256": "0e49107d38ebfbfea7b5879e7d57631757b85b455101e2d01346e48702469a30",
+  "sha256": "dd9118868ab54b07b8cd31238d292bcc519aa73f136fa1031a57781f574e205b",
   "page": "https://apps.datpl.com/software/?s=da-sign-cut",
-  "notes_hi": "• बॉक्स = टुकड़ों का साइज़ (सिर्फ कटिंग वाला हिस्सा), शीट साइज़ खाली भी छोड़ सकते हैं\n• अक्षर अब उल्टे (180°) नहीं घूमते\n• स्टिकर शीट, LED प्लानर, डॉकर के अंदर अपडेट",
-  "notes_en": "• Box = size of the pieces (cut area only); the sheet size may be left empty\n• Letters are no longer turned upside down\n• Sticker sheets, LED planner, updates inside the docker"
+  "notes_hi": "",
+  "notes_en": "• Plans: your licence shows the tabs of your plan (Basic, CNC, LED or Pro)\n• New Cost tab: cost of a 3D letter job – acrylic, WPC, LED, SMPS, aluminium channel in metres\n• LED modules at their real size and turned to follow the letter\n• Colours: the sheet size is optional – empty means the smallest box"
 }

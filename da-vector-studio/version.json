@@ -1,7 +1,7 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "url": "https://apps.datpl.com/dl/datpl-software/raw/main/da-vector-studio/DA-Vector-Studio-Setup.exe",
-  "sha256": "1783cbf4abe47f24f8b13ea830564e53c66c7c80261def9fcf16ce57f77f4c20",
+  "sha256": "6434eb831f378024d8fdf0563fc5b4f2ead05a35e71e4923b1ffe634c40fedb6",
   "page": "https://apps.datpl.com/software/?s=da-vector-studio",
   "notes_hi": "",
   "notes_en": "• Trace: small images are made 4x bigger with AI first, so small text comes out sharp\n• Trace (image to smooth vector layers) and Upscale (AI, 2x / 4x)"

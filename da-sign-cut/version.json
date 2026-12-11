@@ -1,8 +1,8 @@
 {
-  "version": "2.0.16",
+  "version": "2.0.17",
   "url": "https://apps.datpl.com/dl/datpl-software/raw/main/da-sign-cut/DA-Sign-Cut-Setup.exe",
-  "sha256": "e10f612337091852802dd3c25b8bb0f8d5c0e765ca5eacca14871eb41f5a341b",
+  "sha256": "6a808f6426fc03c9cf126ef70cbf7fa94b0184807aba140b0e084443192b8002",
   "page": "https://apps.datpl.com/software/?s=da-sign-cut",
   "notes_hi": "",
-  "notes_en": "• Nesting: the box keeps the sheet width but is only as tall as the pieces need, with the size and sq ft on top – so you know how much acrylic or ACP to put on the machine"
+  "notes_en": "• Text and combined objects: letters that do not touch become separate pieces – no need to break them apart before nesting\n• Nesting: the box keeps the sheet width but is only as tall as the pieces need, with the size and sq ft on top"
 }

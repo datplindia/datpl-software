@@ -10,6 +10,7 @@ A docker inside CorelDRAW (X7 and newer, 64-bit Windows): colour sheets for acry
 - `version.json` is read by the docker to offer updates – keep `sha256` correct for every new Setup.
 
 ## Changelog
+- **2.0.17** – One object (text / combined curve) with separate letters is split into one piece per island (outer outline + its holes, `Grouping.Islands`); the copy on the sheet keeps only that letter's sub-paths (`KeepParts`, matched by start node).
 - **2.0.16** – Nesting: "Show only the used height (keep the sheet width)" (on by default) – `Layout.TrimHeight`; label shows W x used H mm and sq ft; status lists each sheet's size and total sq ft.
 - **2.0.15** – Plans: the licence token's tab list (`f`) decides which tabs show (Licence tab always); licences without a list show every tab; plan name in the header.
 - **2.0.14** – Cost tab: channel in metres (outside + holes); SMPS price list per size (24…1000 W, 12 V) instead of price per watt, smallest fitting SMPS (several of the biggest when needed); LED tab uses the same list.

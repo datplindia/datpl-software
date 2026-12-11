@@ -1,7 +1,7 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "url": "https://apps.datpl.com/dl/datpl-software/raw/main/da-vector-studio/DA-Vector-Studio-Setup.exe",
-  "sha256": "8a4c033c656dee1cb4db228dff1cf2e1740d4bbaefdf2ad432227aeb34f3eb75",
+  "sha256": "3d72b5a2b7faf4f6185d44d855713f41f808664190f454977a3ae58b559db5ff",
   "page": "https://apps.datpl.com/software/?s=da-vector-studio",
   "notes_hi": "",
   "notes_en": "• Trace: long straight edges come out as exact straight lines (no zig-zag)\n• Trace: small images are made 4x bigger with AI first, so small text comes out sharp\n• Setup: Open CorelDRAW button"

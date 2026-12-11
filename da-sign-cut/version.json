@@ -1,8 +1,8 @@
 {
-  "version": "2.0.18",
+  "version": "2.0.19",
   "url": "https://apps.datpl.com/dl/datpl-software/raw/main/da-sign-cut/DA-Sign-Cut-Setup.exe",
-  "sha256": "dd4894424d0a3915e59302c08c4beb3e7c3814426bc09e8d2cebbda210435e83",
+  "sha256": "ce8b38e2c071350f7da09fb84d68fb9b55ff017e208dafdf526eb88d61932f83",
   "page": "https://apps.datpl.com/software/?s=da-sign-cut",
   "notes_hi": "",
-  "notes_en": "• LED: straight parts get straight rows of modules, spread evenly – a 10 x 4 inch box with 3 inch modules now gets 6 (2 inch rows) or 9 (1.5 inch rows)\n• LED: 'Gap between modules' and 'Distance between rows' are now the most allowed; curves still get modules that follow the stroke\n• LED strip: new 'Edge + lines inside' – one line along the edge, then more lines inside every set distance; the strip length, watts and the power supply are worked out for the whole selection\n• LED: a background panel in the selection is left out (can be turned off)\n• The tab names stay on one line; the docker opens wider\n• The link at the bottom and \"Buy a licence\" open the DA Sign Cut web page"
+  "notes_en": "• LED strip: 'One piece per letter' – the rows become one snake and the lines along the edge one spiral, so each letter needs only one power joint (green dot = where the power goes in)\n• The report shows how many strip pieces / solder joints there are"
 }

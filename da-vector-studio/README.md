@@ -1,0 +1,18 @@
+# DA Vector Studio – CorelDRAW docker
+
+A docker inside CorelDRAW (X7 and newer, 64-bit Windows) that
+
+- **Trace** – turns an image (for example a sign design made in ChatGPT) into clean, smooth vector curves: one layer per colour, sharp corners kept, straight lines straight, few nodes. Colours automatic or a fixed number, smoothness and detail sliders, remove background, "layers overlap" (print) or "pieces side by side" (cutting).
+- **Upscale** – makes an image 2× or 4× bigger with AI (Real-ESRGAN, runs on the PC, no upload) so it stays sharp in print. Falls back to a normal sharp enlargement on PCs where the AI cannot run (for example Windows 7).
+
+- **Download:** [DA-Vector-Studio-Setup.exe](https://github.com/datplindia/datpl-software/raw/main/da-vector-studio/DA-Vector-Studio-Setup.exe) (close CorelDRAW first)
+- **Open:** CorelDRAW → Window → Dockers → DA Vector Studio
+- **Licence:** `DVS-…` key, one PC per key (Digital Arts, WhatsApp +91 99332 11177)
+- `version.json` is read by the docker to offer updates – keep `sha256` correct for every new Setup.
+
+## Files installed
+`<CorelDRAW>\Programs64\Addons\DAVectorStudio\`: `DAVectorStudio.dll` (docker), `DAVectorStudioHelper.exe` (internet + AI upscaling, so CorelDRAW itself can stay blocked in the firewall), `onnxruntime.dll` + Visual C++ runtime DLLs, `upscale-x4.onnx`, `AppUI.xslt`, `UserUI.xslt`, `CorelDrw.addon`, `NOTICES.txt` (third-party licences).
+Settings, licence and log: `%APPDATA%\DigitalArts\VectorStudio\`.
+
+## Changelog
+- **1.0.0** – First version: Trace and Upscale tabs, licence (lr-api product `vectorstudio`), update check.

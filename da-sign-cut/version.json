@@ -1,8 +1,8 @@
 {
-  "version": "2.0.17",
+  "version": "2.0.18",
   "url": "https://apps.datpl.com/dl/datpl-software/raw/main/da-sign-cut/DA-Sign-Cut-Setup.exe",
-  "sha256": "6a808f6426fc03c9cf126ef70cbf7fa94b0184807aba140b0e084443192b8002",
+  "sha256": "a5e4df642b6739cb9bb4d70e0d3be2939babb1345e1dd922d4979ba4843e776b",
   "page": "https://apps.datpl.com/software/?s=da-sign-cut",
   "notes_hi": "",
-  "notes_en": "• Text and combined objects: letters that do not touch become separate pieces – no need to break them apart before nesting\n• Nesting: the box keeps the sheet width but is only as tall as the pieces need, with the size and sq ft on top"
+  "notes_en": "• LED: straight parts get straight rows of modules, spread evenly – a 10 x 4 inch box with 3 inch modules now gets 6 (2 inch rows) or 9 (1.5 inch rows)\n• LED: 'Gap between modules' and 'Distance between rows' are now the most allowed; curves still get modules that follow the stroke\n• The tab names stay on one line; the docker opens wider\n• The link at the bottom opens the DA Sign Cut web page"
 }

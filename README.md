@@ -12,7 +12,7 @@ Windows software by Digital Arts: downloads, screenshots and notes, one folder p
 | DA Pay Alert: QR और बैंक के पेमेंट ऑफ़िस कंप्यूटर पर लाइव / live QR & bank payments on the office computer (Android) | [pay-alert](pay-alert/) | v1.4.4, [display.datpl.com/pay](https://display.datpl.com/pay/), [डाउनलोड / Download](https://display.datpl.com/pay/DAPayAlert.apk) |
 | Smart Attendance: फेस-रिकग्निशन अटेंडेंस मशीन, DA Workforce से जुड़ी (Android) / face-recognition attendance machine for DA Workforce | [attendance-machine](attendance-machine/) | v1.0.9, [डाउनलोड / Download](https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.9.apk) |
 | DA Sign Cut: CorelDRAW के अंदर रंग की शीट, nesting, LED प्लानर, DXF/PLT / CorelDRAW docker for sign boards | [da-sign-cut](da-sign-cut/) | v2.0.9, [डाउनलोड / Download](https://github.com/datplindia/datpl-software/raw/main/da-sign-cut/DA-Sign-Cut-Setup.exe) |
-| DA Vector Studio: CorelDRAW docker – trace images to smooth vectors, AI upscale 2×/4× | [da-vector-studio](da-vector-studio/) | v1.0.5, [Download](https://github.com/datplindia/datpl-software/raw/main/da-vector-studio/DA-Vector-Studio-Setup.exe) |
+| DA Vector Studio: CorelDRAW docker – trace images to smooth vectors, AI upscale 2×/4× | [da-vector-studio](da-vector-studio/) | v1.0.6, [Download](https://github.com/datplindia/datpl-software/raw/main/da-vector-studio/DA-Vector-Studio-Setup.exe) |
 
 ## पुराने सॉफ्टवेयर / Older software
 

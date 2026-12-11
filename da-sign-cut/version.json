@@ -1,8 +1,8 @@
 {
   "version": "2.0.22",
   "url": "https://apps.datpl.com/dl/datpl-software/raw/main/da-sign-cut/DA-Sign-Cut-Setup.exe?v=2.0.22",
-  "sha256": "2f5c21e4262b7e5401075201fb4159a5acf916a9b19226d86bdec0321911309b",
+  "sha256": "d0c47946796b807d43bc1d11d5a0583d596b20b71437618dd6f51009e41d57bd",
   "page": "https://apps.datpl.com/software/?s=da-sign-cut",
   "notes_hi": "",
-  "notes_en": "• LED strip: new 'Lines in one letter' – set 2 and every letter gets 2 lines along its outline, spread over the stroke (0 = automatic)\n• Automatic strip now uses the least strip that still lights the letter evenly (no more extra lines), and lines that have no room for the strip are left out"
+  "notes_en": "• LED strip: new 'Lines in one letter' – 1 line goes once round the letter just inside the outline (small letters), 2 to 5 lines for big letters; 0 = automatic\n• Automatic strip now uses the least strip that still lights the letter evenly (no more extra lines), and lines that have no room for the strip are left out"
 }

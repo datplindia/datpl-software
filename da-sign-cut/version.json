@@ -1,8 +1,8 @@
 {
   "version": "2.0.20",
   "url": "https://apps.datpl.com/dl/datpl-software/raw/main/da-sign-cut/DA-Sign-Cut-Setup.exe",
-  "sha256": "da465084075a3c5e07b0f42207dd8f9c4cb699d4806ab78feef7a15e5dad1ead",
+  "sha256": "989d7f536f71c7ae73254ecc1141b4bae8f751325b1ecb0c644b14b06f8491dd",
   "page": "https://apps.datpl.com/software/?s=da-sign-cut",
   "notes_hi": "",
-  "notes_en": "• LED strip: new 'Auto (best fill)' – for every letter it tries rows across, rows up and down and lines along the edge, and keeps the one that fills the letter best\n• LED strip in one piece: short rows in narrow strokes are kept (the strip is folded, not cut), so letters like A are filled"
+  "notes_en": "• LED: 'Automatic spacing' (on by default) – pick the module or strip and DA Sign Cut works out the gaps, row distance and edge itself; untick it to set your own\n• LED modules lie along slanted strokes (like the legs of an A); straight where the stroke is straight\n• New module size 1 x 0.5 inch\n• LED strip: new 'Auto (best fill)' – rows across, rows up and down or lines along the edge, whichever fills the letter best\n• LED strip in one piece: short rows in narrow strokes are kept, so letters like A are filled"
 }

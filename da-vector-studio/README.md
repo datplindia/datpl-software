@@ -15,7 +15,7 @@ A docker inside CorelDRAW (X7 and newer, 64-bit Windows) that
 Settings, licence and log: `%APPDATA%\DigitalArts\VectorStudio\`.
 
 ## Changelog
-- **1.0.7** – Import into CorelDRAW X7: the optional Options argument is always passed (X7 answered "type mismatch" when it was left out); several import ways tried, the one that works is logged.
+- **1.0.7** – Import into CorelDRAW X7: the optional Options argument is always passed (X7 answered "type mismatch" when it was left out); several import ways tried, the one that works is logged. Trace: gentle curves (like a swoosh) are no longer turned into straight pieces.
 - **1.0.6** – Trace: long straight edges (letter strokes, lines) become exact straight lines – no zig-zag from the photo's uneven edges.
 - **1.0.5** – Setup: "Open CorelDRAW" button after install / update (CorelDRAW starts as the normal user, not as administrator).
 - **1.0.4** – Trace: "Small image: make it 4× bigger with AI first" (on by default, images under 2500 px) – small text stays readable; size of the result stays that of the original.

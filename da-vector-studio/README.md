@@ -15,6 +15,7 @@ A docker inside CorelDRAW (X7 and newer, 64-bit Windows) that
 Settings, licence and log: `%APPDATA%\DigitalArts\VectorStudio\`.
 
 ## Changelog
+- **1.0.3** – The result goes into CorelDRAW X7 (Import, SetSize, Move called through IDispatch – X7 refused them through C# dynamic: "Could not convert argument 0").
 - **1.0.2** – Helper no longer sets the console encoding (it has no console window – that was the real cause of "The handle is invalid").
 - **1.0.1** – Licence / update / upscale helper starts inside CorelDRAW (fix "The handle is invalid"); reads the selection like DA Sign Cut (Document.SelectionRange) and finds an image inside a group or PowerClip; reads the selected image from its linked file, ExportBitmap, Export or the clipboard (X7 refused ExportBitmap through late binding); shows the real error when the selected image cannot be read; Windows manifest for the setup (no compatibility warning).
 - **1.0.0** – First version: Trace and Upscale tabs, licence (lr-api product `vectorstudio`), update check.

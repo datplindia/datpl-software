@@ -1,8 +1,8 @@
 {
-  "version": "2.0.23",
-  "url": "https://apps.datpl.com/dl/datpl-software/raw/main/da-sign-cut/DA-Sign-Cut-Setup.exe?v=2.0.23",
-  "sha256": "e1be84535d0e19d51f8eb0a1fa0fba11f218dededd7332078cbb6b20abe5a42d",
+  "version": "2.0.24",
+  "url": "https://apps.datpl.com/dl/datpl-software/raw/main/da-sign-cut/DA-Sign-Cut-Setup.exe?v=2.0.24",
+  "sha256": "ca58cc78cd648c45c15b8ffa174eb5b85cfd610225b1c0391d9bf9334383d19b",
   "page": "https://apps.datpl.com/software/?s=da-sign-cut",
   "notes_hi": "",
-  "notes_en": "• Fix: reading text (to nest it, make colour sheets or plan LEDs) could leave hidden copies of the text on top of the original design in CorelDRAW X7. Every temporary copy is now removed"
+  "notes_en": "• LED strip 'Lines across a stroke': 1 = one strip down the middle of every stroke, from one end of the letter to the other; 2 = one loop just inside the outline (up one side, back down the other); 3 = middle + loop; 4 = two loops; 5 = middle + two loops. If the stroke is too narrow, fewer lines are used\n• Automatic strip picks the fewest lines that light the letter evenly"
 }

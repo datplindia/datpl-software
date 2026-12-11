@@ -15,5 +15,5 @@ A docker inside CorelDRAW (X7 and newer, 64-bit Windows) that
 Settings, licence and log: `%APPDATA%\DigitalArts\VectorStudio\`.
 
 ## Changelog
-- **1.0.1** – Licence / update / upscale helper starts inside CorelDRAW (fix "The handle is invalid"); finds an image inside a group or PowerClip; shows the real error when the selected image cannot be read; Windows manifest for the setup (no compatibility warning).
+- **1.0.1** – Licence / update / upscale helper starts inside CorelDRAW (fix "The handle is invalid"); reads the selection like DA Sign Cut (Document.SelectionRange) and finds an image inside a group or PowerClip; shows the real error when the selected image cannot be read; Windows manifest for the setup (no compatibility warning).
 - **1.0.0** – First version: Trace and Upscale tabs, licence (lr-api product `vectorstudio`), update check.

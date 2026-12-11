@@ -1,8 +1,8 @@
 {
-  "version": "2.0.21",
-  "url": "https://apps.datpl.com/dl/datpl-software/raw/main/da-sign-cut/DA-Sign-Cut-Setup.exe?v=2.0.21",
-  "sha256": "f8af76cc620965f9e95555abf4af54e20485f5ad79f2e50ff4996c871ea3f05c",
+  "version": "2.0.22",
+  "url": "https://apps.datpl.com/dl/datpl-software/raw/main/da-sign-cut/DA-Sign-Cut-Setup.exe?v=2.0.22",
+  "sha256": "d0c47946796b807d43bc1d11d5a0583d596b20b71437618dd6f51009e41d57bd",
   "page": "https://apps.datpl.com/software/?s=da-sign-cut",
   "notes_hi": "",
-  "notes_en": "• LED strip: new 'Strip width' (6, 8 mm …). The strip is drawn at its real width, stays inside the letter, and lines never overlap (at least one strip width + 2 mm apart)\n• Automatic spacing for strip: about 3 mm from the letter edge, lines 1 inch apart (wide strips: 3 strip widths)"
+  "notes_en": "• LED strip: new 'Lines in one letter' – 1 line goes once round the letter just inside the outline (small letters), 2 to 5 lines for big letters; 0 = automatic\n• Automatic strip now uses the least strip that still lights the letter evenly (no more extra lines), and lines that have no room for the strip are left out"
 }

@@ -1,8 +1,8 @@
 {
-  "version": "2.0.19",
+  "version": "2.0.20",
   "url": "https://apps.datpl.com/dl/datpl-software/raw/main/da-sign-cut/DA-Sign-Cut-Setup.exe",
-  "sha256": "ce8b38e2c071350f7da09fb84d68fb9b55ff017e208dafdf526eb88d61932f83",
+  "sha256": "da465084075a3c5e07b0f42207dd8f9c4cb699d4806ab78feef7a15e5dad1ead",
   "page": "https://apps.datpl.com/software/?s=da-sign-cut",
   "notes_hi": "",
-  "notes_en": "• LED strip: 'One piece per letter' – the rows become one snake and the lines along the edge one spiral, so each letter needs only one power joint (green dot = where the power goes in)\n• The report shows how many strip pieces / solder joints there are"
+  "notes_en": "• LED strip: new 'Auto (best fill)' – for every letter it tries rows across, rows up and down and lines along the edge, and keeps the one that fills the letter best\n• LED strip in one piece: short rows in narrow strokes are kept (the strip is folded, not cut), so letters like A are filled"
 }

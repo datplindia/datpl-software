@@ -1,8 +1,8 @@
 {
-  "version": "1.0.16",
-  "versionCode": 17,
-  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.16.apk",
-  "sha256": "c459486e37c1326d6ff220c24fa2d66eee05cc1240df65a7eccd7274089955b8",
-  "notes_en": "Battery alerts are also spoken (battery low / charger off), once and then every 10 minutes. Can be turned off in Admin > Machine.",
-  "notes_hi": "Battery की चेतावनी अब आवाज़ में भी (battery कम / charger बंद), एक बार और फिर हर 10 मिनट। एडमिन → Machine से बंद कर सकते हैं।"
+  "version": "1.0.17",
+  "versionCode": 18,
+  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.17.apk",
+  "sha256": "335647e8b3a7a6beb2830232390a501696a1d6067487c944558c919972b7674c",
+  "notes_en": "Greeting, birthday and battery lines now come from DA Workforce > Settings > Attendance > Machine voice, where you can hear and edit them.",
+  "notes_hi": "अभिवादन, जन्मदिन और battery की लाइनें अब DA Workforce → Settings → Attendance → Machine voice से आती हैं, जहाँ उन्हें सुनकर बदल सकते हैं।"
 }

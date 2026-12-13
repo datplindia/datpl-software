@@ -1,8 +1,8 @@
 {
-  "version": "1.0.19",
-  "versionCode": 20,
-  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.19.apk",
-  "sha256": "d3634102418a34ce9889108aff0bc25327fb8c9361515d24448087978592a896",
-  "notes_en": "No phone (robot) voice by default; Test voice shows exactly what played.",
-  "notes_hi": "डिफ़ॉल्ट में फ़ोन की (robot) आवाज़ बंद; Test voice बताता है क्या बजा।"
+  "version": "1.0.20",
+  "versionCode": 21,
+  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.20.apk",
+  "sha256": "3ed5be773ff3b06ec74ba4adce48a88ef37d0c1aa30c8bc5174955080d72ffb5",
+  "notes_en": "All machine switches (auto QR, battery, volume, phone voice) can be set from DA Workforce > Settings > Attendance. Auto QR only at check-in and check-out times.",
+  "notes_hi": "मशीन के सारे स्विच (अपने-आप QR, battery, volume, फ़ोन की आवाज़) अब DA Workforce → Settings → Attendance से। अपने-आप QR सिर्फ़ आने और जाने के समय।"
 }

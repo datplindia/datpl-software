@@ -1,8 +1,8 @@
 {
-  "version": "1.0.9",
-  "versionCode": 10,
-  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.9.apk",
-  "sha256": "7f97b47e6633aa6c8c9212e76cb80c4aab7dd5285c0c15945a7e251aad37200e",
-  "notes_en": "Screen turns off (black) after 10 s with nobody in front; wakes instantly on a face or touch. Camera checks slower while asleep to save battery.",
-  "notes_hi": "10 सेकंड तक कोई सामने न हो तो स्क्रीन बंद (काली); चेहरा दिखते या छूते ही तुरंत चालू। स्क्रीन बंद रहने पर कैमरा धीमी रफ़्तार से जाँचता है, बैटरी बचती है।"
+  "version": "1.0.10",
+  "versionCode": 11,
+  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.10.apk",
+  "sha256": "88086b755f65e64ef1e60231e46ef9f18eecfb1a05a21d572603aefcd9e8fb52",
+  "notes_en": "Big battery alert on the bottom of the screen: red when battery is low (default 20%, settable), yellow when the charger is switched off, green when charging again. Admin settings for level, charger alert and beep.",
+  "notes_hi": "स्क्रीन के नीचे बड़ा battery alert: battery कम हो तो लाल (डिफ़ॉल्ट 20%, बदल सकते हैं), charger बंद हो तो पीला, फिर से चार्ज होने पर हरा। एडमिन में % , charger alert और beep की सेटिंग।"
 }

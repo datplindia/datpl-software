@@ -1,8 +1,8 @@
 {
-  "version": "1.0.11",
-  "versionCode": 12,
-  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.11.apk",
-  "sha256": "a3d4537554ac249d1fe2a831529dd7b0554da0dc76f517218c4b7ff4c63d72ef",
-  "notes_en": "Big \"Use PIN\" button; tap \"Use PIN\" message to enter PIN; \"Not you? Use PIN\" cancels a wrong-name entry within 10 seconds; the app now updates itself from GitHub.",
-  "notes_hi": "बड़ा \"Use PIN\" बटन; \"Use PIN\" पट्टी पर टैप से PIN; ग़लत नाम पर 10 सेकंड में \"Not you? Use PIN\" से एंट्री रद्द; ऐप अब GitHub से ख़ुद अपडेट होता है।"
+  "version": "1.0.12",
+  "versionCode": 13,
+  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.12.apk",
+  "sha256": "bab68ac0dbfe5fcff9248a3b62e0dba976d6e01342d3416dde1f12c004e39b8a",
+  "notes_en": "PIN entry: type only your employee number (1 for DAT-001) on big number buttons; your name shows before you enter the PIN.",
+  "notes_hi": "PIN से एंट्री: सिर्फ़ कर्मचारी नंबर (DAT-001 के लिए 1) बड़े नंबर बटनों से; PIN से पहले अपना नाम दिखता है।"
 }

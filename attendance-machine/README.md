@@ -5,7 +5,7 @@
 **किसी भी Android फ़ोन या टैबलेट को फेस-रिकग्निशन अटेंडेंस मशीन बनाइए, जो सीधे DA Workforce से जुड़ी है।**
 Turn any Android phone or tablet into a face-recognition attendance machine connected to DA Workforce.
 
-- डाउनलोड / Download: **[SmartAttendance-1.0.10.apk](https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.10.apk)** (Android 8+, ~80 MB)
+- डाउनलोड / Download: **[SmartAttendance-1.0.11.apk](https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.11.apk)** (Android 8+, ~80 MB)
 - मशीन जोड़ने का कोड / pairing code: **DA Workforce → Settings → Attendance → Add machine**
 - आज की अटेंडेंस / today's attendance: **DA Workforce → Dashboard → "Attendance today"**
 
@@ -16,6 +16,8 @@ Turn any Android phone or tablet into a face-recognition attendance machine conn
 - **रिसेप्शन मोड**: दिन भर चुप; सिर्फ़ चेक-इन और चेक-आउट पर "ting" और बड़ा ✓। ग्राहकों के चेहरों पर कोई बॉक्स नहीं; कोई न दिखे तो स्क्रीन धीमी
 - **RFID / NFC कार्ड** (फ़ोन का NFC या USB 13.56 MHz रीडर) और **PIN**; कर्मचारी-स्तर पर FACE+CARD जैसे दो-तरीके
 - **DA Workforce में अपने-आप**: attendance_events + attendance_days, लंच कटौती (डिफ़ॉल्ट 1 घंटा), ओवरटाइम Pending में (Payroll में Approve करने पर सैलरी में)
+- **ख़ुद अपडेट**: नया वर्ज़न यहाँ डालते ही मशीन पर "New update" आता है; एडमिन PIN → Update now
+- **ग़लत नाम?** ✓ के साथ "Not you? Use PIN" — 10 सेकंड में एंट्री रद्द, फिर PIN से सही एंट्री
 - **Battery alert**: battery कम हो या charger बंद हो तो स्क्रीन के नीचे बड़ी पट्टी, ताकि सबको दिखे
 - **इंटरनेट न हो तब भी** अटेंडेंस; नेट आते ही सिंक
 - **किओस्क मोड**: मशीन पर सिर्फ़ यही ऐप; फ़ोन की ग़लत घड़ी का अपने-आप सुधार
@@ -40,6 +42,7 @@ Install new versions over the old one (do not uninstall) to keep pairing and dat
 
 | वर्ज़न | मुख्य बदलाव |
 |---|---|
+| 1.0.11 | बड़ा PIN बटन, "Not you? Use PIN" (ग़लत नाम रद्द), ऐप ख़ुद अपडेट (GitHub से) |
 | 1.0.10 | बड़ा battery alert: battery कम (लाल), charger बंद (पीला), चार्जिंग (हरा); एडमिन में सेटिंग |
 | 1.0.9 | 10 सेकंड तक कोई न दिखे तो स्क्रीन बंद (काली), चेहरा दिखते ही चालू; बैटरी बचत |
 | 1.0.8 | एक व्यक्ति = एक नाम (सख़्त मिलान); रिसेप्शन मोड: ting + बड़ा ✓ सिर्फ़ IN/OUT पर, बाकी चुप; स्क्रीन धीमी |

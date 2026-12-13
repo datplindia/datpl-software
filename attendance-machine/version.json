@@ -1,8 +1,8 @@
 {
-  "version": "1.0.10",
-  "versionCode": 11,
-  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.10.apk",
-  "sha256": "88086b755f65e64ef1e60231e46ef9f18eecfb1a05a21d572603aefcd9e8fb52",
-  "notes_en": "Big battery alert on the bottom of the screen: red when battery is low (default 20%, settable), yellow when the charger is switched off, green when charging again. Admin settings for level, charger alert and beep.",
-  "notes_hi": "स्क्रीन के नीचे बड़ा battery alert: battery कम हो तो लाल (डिफ़ॉल्ट 20%, बदल सकते हैं), charger बंद हो तो पीला, फिर से चार्ज होने पर हरा। एडमिन में % , charger alert और beep की सेटिंग।"
+  "version": "1.0.11",
+  "versionCode": 12,
+  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.11.apk",
+  "sha256": "a3d4537554ac249d1fe2a831529dd7b0554da0dc76f517218c4b7ff4c63d72ef",
+  "notes_en": "Big \"Use PIN\" button; tap \"Use PIN\" message to enter PIN; \"Not you? Use PIN\" cancels a wrong-name entry within 10 seconds; the app now updates itself from GitHub.",
+  "notes_hi": "बड़ा \"Use PIN\" बटन; \"Use PIN\" पट्टी पर टैप से PIN; ग़लत नाम पर 10 सेकंड में \"Not you? Use PIN\" से एंट्री रद्द; ऐप अब GitHub से ख़ुद अपडेट होता है।"
 }

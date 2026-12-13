@@ -1,8 +1,8 @@
 {
-  "version": "1.0.14",
-  "versionCode": 15,
-  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.14.apk",
-  "sha256": "fd10f96d167c11fc1d296aea1dac045101ec2e2d5c5e5a9064e515a3f4e5ecea",
-  "notes_en": "The app version now shows on the attendance screen (under the machine name) and in Admin > Machine.",
-  "notes_hi": "ऐप का वर्ज़न अब अटेंडेंस स्क्रीन पर (मशीन के नाम के साथ) और एडमिन → Machine में दिखता है।"
+  "version": "1.0.15",
+  "versionCode": 16,
+  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.15.apk",
+  "sha256": "588ca18baa33196f5b71234a8be166192f6b13051f33299fbf6cd599df359ae9",
+  "notes_en": "Greetings use the employee's Nickname from DA Workforce (else first name). Voice greeting and birthday/anniversary switches can be changed from DA Workforce > Settings > Attendance.",
+  "notes_hi": "अभिवादन में DA Workforce का Nickname (वरना पहला नाम)। आवाज़ और जन्मदिन/सालगिरह के स्विच अब DA Workforce → Settings → Attendance से भी बदलते हैं।"
 }

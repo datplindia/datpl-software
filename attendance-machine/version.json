@@ -1,8 +1,8 @@
 {
-  "version": "1.0.15",
-  "versionCode": 16,
-  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.15.apk",
-  "sha256": "588ca18baa33196f5b71234a8be166192f6b13051f33299fbf6cd599df359ae9",
-  "notes_en": "Greetings use the employee's Nickname from DA Workforce (else first name). Voice greeting and birthday/anniversary switches can be changed from DA Workforce > Settings > Attendance.",
-  "notes_hi": "अभिवादन में DA Workforce का Nickname (वरना पहला नाम)। आवाज़ और जन्मदिन/सालगिरह के स्विच अब DA Workforce → Settings → Attendance से भी बदलते हैं।"
+  "version": "1.0.16",
+  "versionCode": 17,
+  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.16.apk",
+  "sha256": "c459486e37c1326d6ff220c24fa2d66eee05cc1240df65a7eccd7274089955b8",
+  "notes_en": "Battery alerts are also spoken (battery low / charger off), once and then every 10 minutes. Can be turned off in Admin > Machine.",
+  "notes_hi": "Battery की चेतावनी अब आवाज़ में भी (battery कम / charger बंद), एक बार और फिर हर 10 मिनट। एडमिन → Machine से बंद कर सकते हैं।"
 }

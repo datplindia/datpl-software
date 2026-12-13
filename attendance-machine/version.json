@@ -1,8 +1,8 @@
 {
-  "version": "1.0.13",
-  "versionCode": 14,
-  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.13.apk",
-  "sha256": "8869de95d4ceb76a2069448537ae3f2a226039392edfc0d49b5bda850297da0d",
-  "notes_en": "QR attendance (scan with DA Workforce, no name or code); voice greeting in Monika's voice on the first entry; Happy Birthday / Anniversary screen with music; Update now from DA Workforce; update check every hour.",
-  "notes_hi": "QR अटेंडेंस (DA Workforce से स्कैन, नाम/कोड नहीं); पहली एंट्री पर मोनिका की आवाज़ में अभिवादन; जन्मदिन/सालगिरह पर बधाई और धुन; DA Workforce से \"Update now\"; हर घंटे अपडेट की जाँच।"
+  "version": "1.0.14",
+  "versionCode": 15,
+  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.14.apk",
+  "sha256": "fd10f96d167c11fc1d296aea1dac045101ec2e2d5c5e5a9064e515a3f4e5ecea",
+  "notes_en": "The app version now shows on the attendance screen (under the machine name) and in Admin > Machine.",
+  "notes_hi": "ऐप का वर्ज़न अब अटेंडेंस स्क्रीन पर (मशीन के नाम के साथ) और एडमिन → Machine में दिखता है।"
 }

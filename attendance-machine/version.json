@@ -1,8 +1,8 @@
 {
-  "version": "1.0.12",
-  "versionCode": 13,
-  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.12.apk",
-  "sha256": "bab68ac0dbfe5fcff9248a3b62e0dba976d6e01342d3416dde1f12c004e39b8a",
-  "notes_en": "PIN entry: type only your employee number (1 for DAT-001) on big number buttons; your name shows before you enter the PIN.",
-  "notes_hi": "PIN से एंट्री: सिर्फ़ कर्मचारी नंबर (DAT-001 के लिए 1) बड़े नंबर बटनों से; PIN से पहले अपना नाम दिखता है।"
+  "version": "1.0.13",
+  "versionCode": 14,
+  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.13.apk",
+  "sha256": "8869de95d4ceb76a2069448537ae3f2a226039392edfc0d49b5bda850297da0d",
+  "notes_en": "QR attendance (scan with DA Workforce, no name or code); voice greeting in Monika's voice on the first entry; Happy Birthday / Anniversary screen with music; Update now from DA Workforce; update check every hour.",
+  "notes_hi": "QR अटेंडेंस (DA Workforce से स्कैन, नाम/कोड नहीं); पहली एंट्री पर मोनिका की आवाज़ में अभिवादन; जन्मदिन/सालगिरह पर बधाई और धुन; DA Workforce से \"Update now\"; हर घंटे अपडेट की जाँच।"
 }

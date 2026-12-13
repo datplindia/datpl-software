@@ -5,7 +5,7 @@
 **किसी भी Android फ़ोन या टैबलेट को फेस-रिकग्निशन अटेंडेंस मशीन बनाइए, जो सीधे DA Workforce से जुड़ी है।**
 Turn any Android phone or tablet into a face-recognition attendance machine connected to DA Workforce.
 
-- डाउनलोड / Download: **[SmartAttendance-1.0.18.apk](https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.18.apk)** (Android 8+, ~80 MB)
+- डाउनलोड / Download: **[SmartAttendance-1.0.19.apk](https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.19.apk)** (Android 8+, ~80 MB)
 - मशीन जोड़ने का कोड / pairing code: **DA Workforce → Settings → Attendance → Add machine**
 - आज की अटेंडेंस / today's attendance: **DA Workforce → Dashboard → "Attendance today"**
 
@@ -44,6 +44,7 @@ Install new versions over the old one (do not uninstall) to keep pairing and dat
 
 | वर्ज़न | मुख्य बदलाव |
 |---|---|
+| 1.0.19 | फ़ोन की आवाज़ डिफ़ॉल्ट बंद, Test voice में जाँच |
 | 1.0.18 | मोनिका की आवाज़ ठीक, पूरा वॉइस पैकेज, अपने-आप QR |
 | 1.0.17 | आवाज़ की लाइनें Workforce (Machine voice) से, वहीं सुनें और बदलें |
 | 1.0.16 | Battery कम / charger बंद की चेतावनी आवाज़ में भी |

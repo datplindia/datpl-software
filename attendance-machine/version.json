@@ -1,8 +1,8 @@
 {
-  "version": "1.0.17",
-  "versionCode": 18,
-  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.17.apk",
-  "sha256": "335647e8b3a7a6beb2830232390a501696a1d6067487c944558c919972b7674c",
-  "notes_en": "Greeting, birthday and battery lines now come from DA Workforce > Settings > Attendance > Machine voice, where you can hear and edit them.",
-  "notes_hi": "अभिवादन, जन्मदिन और battery की लाइनें अब DA Workforce → Settings → Attendance → Machine voice से आती हैं, जहाँ उन्हें सुनकर बदल सकते हैं।"
+  "version": "1.0.18",
+  "versionCode": 19,
+  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.18.apk",
+  "sha256": "f85f49f299d28efeba51c1ac76b8bff93e42269d99b74c659b305b0c5d9afb9a",
+  "notes_en": "Monika's voice fixed (slow downloads no longer fall back to the phone voice); full voice package download with status in Admin > Machine; QR opens by itself when a face is not recognised (Off/5/10/15/20 s).",
+  "notes_hi": "मोनिका की आवाज़ ठीक (धीमे डाउनलोड पर अब फ़ोन की आवाज़ नहीं); एडमिन → Machine में पूरा वॉइस पैकेज डाउनलोड और उसकी स्थिति; चेहरा न पहचाने तो QR अपने-आप (बंद/5/10/15/20 सेकंड)।"
 }

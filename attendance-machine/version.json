@@ -1,8 +1,8 @@
 {
-  "version": "1.0.21",
-  "versionCode": 22,
-  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.21.apk",
-  "sha256": "d0ec83c7c0936bb3e9b9d7245a800d8976ce39bf2b90e7ee1957b08cc02b67e1",
-  "notes_en": "Voice package button is active only when new lines are waiting, with progress and the reason if it stops. Test voice plays a different line each time. Clear warning if the phone is no longer paired.",
-  "notes_hi": "वॉइस पैकेज बटन तभी चालू जब नई लाइनें बाकी हों, साथ में प्रोग्रेस और रुकने का कारण। Test voice हर बार अलग लाइन। फ़ोन पेयर्ड न रहे तो साफ़ चेतावनी।"
+  "version": "1.0.22",
+  "versionCode": 23,
+  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.22.apk",
+  "sha256": "1f53163495f7eeb326828b0c64aee93f70aa70a755ec2532ead68e7ecc0bf15a",
+  "notes_en": "More natural greeting voice (with pauses). Female or male voice can be chosen in DA Workforce > Machine voice; the machine downloads the new voice by itself.",
+  "notes_hi": "अभिवादन की आवाज़ अब ज़्यादा स्वाभाविक (ठहराव के साथ)। DA Workforce → Machine voice में Female या Male आवाज़ चुनें; मशीन नई आवाज़ अपने-आप ले लेगी।"
 }

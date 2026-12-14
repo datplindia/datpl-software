@@ -1,8 +1,8 @@
 {
-  "version": "1.0.20",
-  "versionCode": 21,
-  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.20.apk",
-  "sha256": "3ed5be773ff3b06ec74ba4adce48a88ef37d0c1aa30c8bc5174955080d72ffb5",
-  "notes_en": "All machine switches (auto QR, battery, volume, phone voice) can be set from DA Workforce > Settings > Attendance. Auto QR only at check-in and check-out times.",
-  "notes_hi": "मशीन के सारे स्विच (अपने-आप QR, battery, volume, फ़ोन की आवाज़) अब DA Workforce → Settings → Attendance से। अपने-आप QR सिर्फ़ आने और जाने के समय।"
+  "version": "1.0.21",
+  "versionCode": 22,
+  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.21.apk",
+  "sha256": "d0ec83c7c0936bb3e9b9d7245a800d8976ce39bf2b90e7ee1957b08cc02b67e1",
+  "notes_en": "Voice package button is active only when new lines are waiting, with progress and the reason if it stops. Test voice plays a different line each time. Clear warning if the phone is no longer paired.",
+  "notes_hi": "वॉइस पैकेज बटन तभी चालू जब नई लाइनें बाकी हों, साथ में प्रोग्रेस और रुकने का कारण। Test voice हर बार अलग लाइन। फ़ोन पेयर्ड न रहे तो साफ़ चेतावनी।"
 }

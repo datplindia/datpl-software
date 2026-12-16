@@ -5,7 +5,7 @@
 **किसी भी Android फ़ोन या टैबलेट को फेस-रिकग्निशन अटेंडेंस मशीन बनाइए, जो सीधे DA Workforce से जुड़ी है।**
 Turn any Android phone or tablet into a face-recognition attendance machine connected to DA Workforce.
 
-- डाउनलोड / Download: **[SmartAttendance-1.0.24.apk](https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.24.apk)** (Android 8+, ~80 MB)
+- डाउनलोड / Download: **[SmartAttendance-1.0.25.apk](https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.25.apk)** (Android 8+, ~80 MB)
 - मशीन जोड़ने का कोड / pairing code: **DA Workforce → Settings → Attendance → Add machine**
 - आज की अटेंडेंस / today's attendance: **DA Workforce → Dashboard → "Attendance today"**
 
@@ -44,6 +44,7 @@ Install new versions over the old one (do not uninstall) to keep pairing and dat
 
 | वर्ज़न | मुख्य बदलाव |
 |---|---|
+| 1.0.25 | तेज़ फेस पहचान |
 | 1.0.24 | दूरी की सीमा; एडमिन QR लॉगिन |
 | 1.0.23 | First In – Last Out; बीच में 'Attendance marked' |
 | 1.0.22 | स्वाभाविक आवाज़; Female/Male आवाज़ Workforce से |

@@ -1,8 +1,8 @@
 {
-  "version": "1.0.24",
-  "versionCode": 25,
-  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.24.apk",
-  "sha256": "68514bd9c60dddcb17581db4277c2e78f8df60e99faf2fc9ef373c34f377b27d",
-  "notes_en": "Faces farther than the set distance are ignored (screen stays off, no attendance). Admin menu opens by scanning a QR with DA Workforce, no PIN in front of staff.",
-  "notes_hi": "तय दूरी से दूर के चेहरे अनदेखे (स्क्रीन बंद रहेगी, अटेंडेंस नहीं लगेगी)। एडमिन मेनू DA Workforce से QR स्कैन करके खुलेगा, स्टाफ़ के सामने PIN नहीं।"
+  "version": "1.0.25",
+  "versionCode": 26,
+  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.25.apk",
+  "sha256": "882ab1d37e1ac378e2f9c78eb2f3a920f63c42f6f1d380e1fd80ce8028b2ab29",
+  "notes_en": "Faster face recognition: sharper camera frames, a clear match is accepted in 1–2 frames, the screen wakes quicker.",
+  "notes_hi": "तेज़ फेस पहचान: कैमरे की साफ़ तस्वीर, पक्का मिलान 1–2 फ़्रेम में, स्क्रीन जल्दी जागती है।"
 }

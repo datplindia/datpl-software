@@ -1,8 +1,8 @@
 {
-  "version": "1.0.22",
-  "versionCode": 23,
-  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.22.apk",
-  "sha256": "1f53163495f7eeb326828b0c64aee93f70aa70a755ec2532ead68e7ecc0bf15a",
-  "notes_en": "More natural greeting voice (with pauses). Female or male voice can be chosen in DA Workforce > Machine voice; the machine downloads the new voice by itself.",
-  "notes_hi": "अभिवादन की आवाज़ अब ज़्यादा स्वाभाविक (ठहराव के साथ)। DA Workforce → Machine voice में Female या Male आवाज़ चुनें; मशीन नई आवाज़ अपने-आप ले लेगी।"
+  "version": "1.0.23",
+  "versionCode": 24,
+  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.23.apk",
+  "sha256": "a43ce5b22b55b16199795e8ba4511ddcca9f20a8b83342c4184f48496ffac8b1",
+  "notes_en": "Standard First In – Last Out attendance: the first scan of the day is the check-in, the last scan is the check-out. Scans during the day only show 'Attendance marked'. No hours on the machine screen.",
+  "notes_hi": "स्टैंडर्ड First In – Last Out: दिन का पहला scan = check-in, आख़िरी scan = check-out। दिन में बीच के scan पर बस 'Attendance marked'। मशीन पर घंटे नहीं दिखते।"
 }

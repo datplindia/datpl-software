@@ -1,8 +1,8 @@
 {
-  "version": "1.0.25",
-  "versionCode": 26,
-  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.25.apk",
-  "sha256": "882ab1d37e1ac378e2f9c78eb2f3a920f63c42f6f1d380e1fd80ce8028b2ab29",
-  "notes_en": "Faster face recognition: sharper camera frames, a clear match is accepted in 1–2 frames, the screen wakes quicker.",
-  "notes_hi": "तेज़ फेस पहचान: कैमरे की साफ़ तस्वीर, पक्का मिलान 1–2 फ़्रेम में, स्क्रीन जल्दी जागती है।"
+  "version": "1.0.26",
+  "versionCode": 27,
+  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.26.apk",
+  "sha256": "9c22b9dbee2384e9bf82c91597037fc9dd10e7c88cd303c71395d5a8a5b82d6f",
+  "notes_en": "IN/OUT/Break buttons removed (First In – Last Out). Auto QR opens only when the same person stands at the machine unrecognised for the set seconds. Archived and resigned employees are hidden.",
+  "notes_hi": "IN/OUT/Break बटन हटाए (First In – Last Out)। अपने-आप QR तभी, जब वही व्यक्ति तय सेकंड तक सामने खड़ा रहे और पहचाना न जाए। Archived / resigned कर्मचारी नहीं दिखते।"
 }

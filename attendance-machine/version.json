@@ -1,8 +1,8 @@
 {
-  "version": "1.0.26",
-  "versionCode": 27,
-  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.26.apk",
-  "sha256": "9c22b9dbee2384e9bf82c91597037fc9dd10e7c88cd303c71395d5a8a5b82d6f",
-  "notes_en": "IN/OUT/Break buttons removed (First In – Last Out). Auto QR opens only when the same person stands at the machine unrecognised for the set seconds. Archived and resigned employees are hidden.",
-  "notes_hi": "IN/OUT/Break बटन हटाए (First In – Last Out)। अपने-आप QR तभी, जब वही व्यक्ति तय सेकंड तक सामने खड़ा रहे और पहचाना न जाए। Archived / resigned कर्मचारी नहीं दिखते।"
+  "version": "1.0.27",
+  "versionCode": 28,
+  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.27.apk",
+  "sha256": "e776ee6bb5ccb21144d3e85264a8e519481226e28a65014b40f30de41710f719",
+  "notes_en": "In an empty room the screen now sleeps and the QR stays shut: a 'face' that neither blinks nor moves for 6 seconds (a pattern on the wall, a shadow) is ignored.",
+  "notes_hi": "खाली कमरे में अब स्क्रीन बंद होगी और QR नहीं खुलेगा: जो 'चेहरा' 6 सेकंड तक न पलक झपकाए न हिले (दीवार का पैटर्न, परछाई), उसे अनदेखा किया जाता है।"
 }

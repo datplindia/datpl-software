@@ -1,8 +1,8 @@
 {
-  "version": "1.0.27",
-  "versionCode": 28,
-  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.27.apk",
-  "sha256": "e776ee6bb5ccb21144d3e85264a8e519481226e28a65014b40f30de41710f719",
-  "notes_en": "In an empty room the screen now sleeps and the QR stays shut: a 'face' that neither blinks nor moves for 6 seconds (a pattern on the wall, a shadow) is ignored.",
-  "notes_hi": "खाली कमरे में अब स्क्रीन बंद होगी और QR नहीं खुलेगा: जो 'चेहरा' 6 सेकंड तक न पलक झपकाए न हिले (दीवार का पैटर्न, परछाई), उसे अनदेखा किया जाता है।"
+  "version": "1.0.28",
+  "versionCode": 29,
+  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.28.apk",
+  "sha256": "34bd54c6c45926f09820700fe2ee605bdda61ead00ecb623376d953eee79537d",
+  "notes_en": "Faster face recognition again (a person standing still is no longer ignored; recognises from a little farther). In the dark the screen lights up the face with full brightness and a white border.",
+  "notes_hi": "फेस पहचान फिर तेज़ (स्थिर खड़ा व्यक्ति अब अनदेखा नहीं; थोड़ी दूर से भी पहचान)। अंधेरे में स्क्रीन पूरी रोशनी और सफ़ेद किनारे से चेहरे को रोशन करती है।"
 }

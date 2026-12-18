@@ -5,7 +5,7 @@ Windows software by Digital Arts: downloads, screenshots and notes, one folder p
 
 | सॉफ्टवेयर / Software | फ़ोल्डर / Folder | स्थिति / Status |
 |---|---|---|
-| DA Design Studio: PSD, Pen Tool, AI Remove Background | [da-design-studio](da-design-studio/) | v1.1.1, [डाउनलोड / Download](https://github.com/datplindia/datpl-software/releases/download/da-design-studio-v1.1.1/DA-Design-Studio-1.1.1-windows-x64.zip) |
+| DA Design Studio: PSD, Pen Tool, AI Remove Background | [da-design-studio](da-design-studio/) | v1.1.2, [डाउनलोड / Download](https://github.com/datplindia/datpl-software/releases/download/da-design-studio-v1.1.2/DA-Design-Studio-1.1.2-windows-x64.zip) |
 | DA Print Desk: प्रिंट की दुकान के ऑनलाइन ऑर्डर अपने आप प्रिंट (print.datpl.com) | [da-print](da-print/) | v1.6.6, [डाउनलोड / Download](https://github.com/datplindia/datpl-software/raw/main/da-print/DAPrintDesk-1.6.6.zip) |
 | Unit Converter: टास्कबार से एक क्लिक में यूनिट बदलें (मुफ़्त) / taskbar unit converter (free) | [unit-converter](unit-converter/) | v1.0.1, [डाउनलोड / Download](https://github.com/datplindia/datpl-software/raw/main/unit-converter/UnitConverter.exe) |
 | Digital Display: अपने TV को बनाइए विज्ञापन का नया ज़रिया (डिजिटल साइनेज) / make your TV a new way to advertise | [digital-display](digital-display/) | v1.0.0, [display.datpl.com](https://display.datpl.com), [TV app](https://display.datpl.com/DigitalDisplay.apk) |

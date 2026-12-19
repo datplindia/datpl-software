@@ -1,8 +1,8 @@
 {
-  "version": "2.0.24",
-  "url": "https://apps.datpl.com/dl/datpl-software/raw/main/da-sign-cut/DA-Sign-Cut-Setup.exe?v=2.0.24",
-  "sha256": "ca58cc78cd648c45c15b8ffa174eb5b85cfd610225b1c0391d9bf9334383d19b",
+  "version": "2.0.25",
+  "url": "https://apps.datpl.com/dl/datpl-software/raw/main/da-sign-cut/DA-Sign-Cut-Setup.exe?v=2.0.25",
+  "sha256": "056f53ddac6a75e5812d1746311761aed7babec56a964cf10ee4e1e23a96d00a",
   "page": "https://apps.datpl.com/software/?s=da-sign-cut",
   "notes_hi": "",
-  "notes_en": "• LED strip 'Lines across a stroke': 1 = one strip down the middle of every stroke, from one end of the letter to the other; 2 = one loop just inside the outline (up one side, back down the other); 3 = middle + loop; 4 = two loops; 5 = middle + two loops. If the stroke is too narrow, fewer lines are used\n• Automatic strip picks the fewest lines that light the letter evenly"
+  "notes_en": "• New tab '3D Letter': select letters and make 3D-printable LED letter frames (STL) for your 3D printer – only the side frame is printed, the acrylic face sits in a step and clicks in\n• Closed back (base printed with the frame) or open back (acrylic at the back too); letter depth, wall, rim, acrylic thickness and clearance; presets for big (3 mm) and small (2 mm) acrylic\n• Snap lip, silicone groove (waterproof), wire hole and drain holes; prints without supports\n• One STL file per letter plus one with all letters; plastic estimate and printer bed check; acrylic cut lines drawn next to the design"
 }

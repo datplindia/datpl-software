@@ -1,8 +1,8 @@
 {
-  "version": "1.0.28",
-  "versionCode": 29,
-  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.28.apk",
-  "sha256": "34bd54c6c45926f09820700fe2ee605bdda61ead00ecb623376d953eee79537d",
-  "notes_en": "Faster face recognition again (a person standing still is no longer ignored; recognises from a little farther). In the dark the screen lights up the face with full brightness and a white border.",
-  "notes_hi": "फेस पहचान फिर तेज़ (स्थिर खड़ा व्यक्ति अब अनदेखा नहीं; थोड़ी दूर से भी पहचान)। अंधेरे में स्क्रीन पूरी रोशनी और सफ़ेद किनारे से चेहरे को रोशन करती है।"
+  "version": "1.0.29",
+  "versionCode": 30,
+  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.29.apk",
+  "sha256": "e2792778e5d6a517133c9ff12b8241483987006022e008879fb2b47f6ab0f48b",
+  "notes_en": "Less battery and heat: the camera does lighter work while the screen sleeps and checks only once a second after 10 minutes with nobody around. Battery level, temperature and charging state are reported every 15 minutes.",
+  "notes_hi": "कम बैटरी और कम गर्मी: स्क्रीन सोई हो तो कैमरा हल्का काम करता है, 10 मिनट तक कोई न आए तो सेकंड में एक बार देखता है। बैटरी, तापमान और चार्जिंग की हालत हर 15 मिनट सर्वर पर।"
 }

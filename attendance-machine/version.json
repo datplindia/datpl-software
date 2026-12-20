@@ -1,8 +1,8 @@
 {
-  "version": "1.0.30",
-  "versionCode": 31,
-  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.30.apk",
-  "sha256": "57a0706c56488fba436502f64889a35d9efc22c0443fc67a59e3090c25384aae",
-  "notes_en": "Fix: the sleeping screen wakes up again when a face comes in front (broken in 1.0.29). Keeps the battery saving.",
-  "notes_hi": "सुधार: सोई स्क्रीन चेहरा सामने आने पर फिर से अपने-आप जागती है (1.0.29 में बिगड़ा था)। बैटरी बचत वैसी ही।"
+  "version": "1.0.31",
+  "versionCode": 32,
+  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.31.apk",
+  "sha256": "7dcfcd36fa3a902bdfee5568d27f4b35fcdd0b0b2486b93d7ff142ae1e417521",
+  "notes_en": "'Attendance marked' or 'Goodbye' now follows each employee's own office timing (Settings > Attendance > Office timings).",
+  "notes_hi": "'Attendance marked' या 'Goodbye' अब हर कर्मचारी की अपनी ड्यूटी के समय (Settings > Attendance > Office timings) के हिसाब से।"
 }

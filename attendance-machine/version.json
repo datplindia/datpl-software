@@ -1,8 +1,8 @@
 {
-  "version": "1.0.29",
-  "versionCode": 30,
-  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.29.apk",
-  "sha256": "e2792778e5d6a517133c9ff12b8241483987006022e008879fb2b47f6ab0f48b",
-  "notes_en": "Less battery and heat: the camera does lighter work while the screen sleeps and checks only once a second after 10 minutes with nobody around. Battery level, temperature and charging state are reported every 15 minutes.",
-  "notes_hi": "कम बैटरी और कम गर्मी: स्क्रीन सोई हो तो कैमरा हल्का काम करता है, 10 मिनट तक कोई न आए तो सेकंड में एक बार देखता है। बैटरी, तापमान और चार्जिंग की हालत हर 15 मिनट सर्वर पर।"
+  "version": "1.0.30",
+  "versionCode": 31,
+  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.30.apk",
+  "sha256": "57a0706c56488fba436502f64889a35d9efc22c0443fc67a59e3090c25384aae",
+  "notes_en": "Fix: the sleeping screen wakes up again when a face comes in front (broken in 1.0.29). Keeps the battery saving.",
+  "notes_hi": "सुधार: सोई स्क्रीन चेहरा सामने आने पर फिर से अपने-आप जागती है (1.0.29 में बिगड़ा था)। बैटरी बचत वैसी ही।"
 }

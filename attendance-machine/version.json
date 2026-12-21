@@ -1,8 +1,8 @@
 {
-  "version": "1.0.31",
-  "versionCode": 32,
-  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.31.apk",
-  "sha256": "7dcfcd36fa3a902bdfee5568d27f4b35fcdd0b0b2486b93d7ff142ae1e417521",
-  "notes_en": "'Attendance marked' or 'Goodbye' now follows each employee's own office timing (Settings > Attendance > Office timings).",
-  "notes_hi": "'Attendance marked' या 'Goodbye' अब हर कर्मचारी की अपनी ड्यूटी के समय (Settings > Attendance > Office timings) के हिसाब से।"
+  "version": "1.0.32",
+  "versionCode": 33,
+  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.32.apk",
+  "sha256": "5e069de79139cedb264bafcd2a8fcc0bf50573774f0a7af39df354d2b1d510f4",
+  "notes_en": "'Goodbye / Thank you' now plays from 30 minutes before the person's shift end (someone leaving 5 minutes early used to get only 'Attendance marked').",
+  "notes_hi": "'Goodbye / Thank you' अब शिफ्ट ख़त्म होने से 30 मिनट पहले से (5 मिनट पहले निकलने वाले को पहले सिर्फ़ 'Attendance marked' मिलता था)।"
 }

@@ -4,10 +4,10 @@
  *   from that copy with byte ranges so they can seek and loop offline. */
 importScripts('../config.js');
 
-const SHELL = 'dn-shell-v2';
+const SHELL = 'dn-shell-v3';
 const MEDIA = 'dn-media-v1';
 const SHELL_FILES = ['./', './index.html', '../config.js', '../qrcode.js', '../overlay.js'];
-const FILES_PREFIX = `${self.DN.supabaseUrl}/storage/v1/object/public/${self.DN.bucket}/`;
+const FILES_PREFIX = `${self.DN.filesBase}/storage/v1/object/public/${self.DN.bucket}/`;
 const DRIVE_PREFIX = 'https://www.googleapis.com/drive/v3/files/';   // customers' Google Drive files
 
 self.addEventListener('install', e => {

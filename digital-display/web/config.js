@@ -2,16 +2,17 @@
  * The key below is Supabase's *publishable* key: it is meant to be public. Security comes from the
  * database rules (row level security), not from hiding this key. */
 self.DN = {
-  supabaseUrl: 'https://chpxvjqfwoxtndilmpox.supabase.co',
-  supabaseKey: 'sb_publishable_GZvaCNNytfgJnn-2jaoDSg_s9dNzrif',
+  supabaseUrl: 'https://jxxbyfpsqzedbfipqdot.supabase.co',   // shared Digital Arts login (DA Grow, DA Card, DA Print…)
+  supabaseKey: 'sb_publishable_awM1wis0O2hsnBzONuNBDg_IwZZh_Se',
+  filesBase: 'https://chpxvjqfwoxtndilmpox.supabase.co',   // old uploads (before Dec 2026) stay here, read-only
   bucket: 'dn-media',
   appName: 'Digital Display',
   // Public address of the website (dashboard at /, TV player at /tv/)
   publicUrl: 'https://display.datpl.com/',
-  version: '1.2.0'
+  version: '1.3.0'
 };
 // Public address of an uploaded file (photos, videos, logo)
-self.DN.fileUrl = key => `${self.DN.supabaseUrl}/storage/v1/object/public/${self.DN.bucket}/${String(key).split('/').map(encodeURIComponent).join('/')}`;
+self.DN.fileUrl = key => `${self.DN.filesBase}/storage/v1/object/public/${self.DN.bucket}/${String(key).split('/').map(encodeURIComponent).join('/')}`;
 
 /* ---------- Customers' own cloud storage (files are never stored by Digital Display) ----------
  * Google: a browser API key (restricted to display.datpl.com + Drive/Picker APIs) and an OAuth client ID

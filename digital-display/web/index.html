@@ -203,7 +203,9 @@
   <form class="acard" id="authForm">
     <div class="ab"><div class="lg"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M10 8.5l4 2-4 2z" fill="#fff"/></svg></div><h2>Digital Display</h2><div class="tag" data-i18n="tagline"></div></div>
     <h3 id="aTitle" style="margin:6px 0 0;font-size:16px;text-align:center"></h3>
+    <div id="aNote" data-i18n="aNote" style="font-size:12.5px;color:#64748b;text-align:center;line-height:1.45"></div>
     <div id="aBizRow"><label for="aBiz" data-i18n="aBiz"></label><input type="text" id="aBiz" autocomplete="organization"></div>
+    <div id="aPhoneRow"><label for="aPhone" data-i18n="aPhone"></label><input type="tel" id="aPhone" autocomplete="tel-national" inputmode="numeric" maxlength="14" placeholder="98XXXXXXXX"></div>
     <div id="aEmailRow"><label for="aEmail" data-i18n="aEmail"></label><input type="email" id="aEmail" autocomplete="email" required></div>
     <div id="aPassRow"><label for="aPass" data-i18n="aPass"></label><input type="password" id="aPass" autocomplete="current-password" minlength="6"></div>
     <button class="go" id="aGo" type="submit"></button>
@@ -492,6 +494,8 @@ const I18N = {
     aLogin: 'Login', aSignup: 'Create account', aSendReset: 'Send reset link', aSetPass: 'Save new password',
     aToSignup: 'New here? Create an account', aToLogin: '← Back to login', aForgot: 'Forgot password?',
     aCheckEmail: 'Almost done! Open the link we emailed you, then log in.', aResetSent: 'Check your email for the reset link.',
+    aPhone: 'Mobile number (India, 10 digits)', aBadPhone: 'Please enter a valid 10-digit Indian mobile number.',
+    aNote: 'One Digital Arts account for all our software — use the same email and password as DA Grow, DA Card or DA Print.',
     aPassChanged: 'Password changed ✓', aWrong: 'Wrong email or password',
     screensTitle: '📺 My TVs', screensHelp: 'Open the Digital Display app on the TV — it shows a 6-digit code. Type it here to link the TV. A green dot means the TV is on. Display ON/OFF switches Digital Display on the TV from here; the PIN unlocks the TV menu in an emergency.',
     getApp: '⬇ TV app (APK)', addTvTitle: '+ Add a TV',
@@ -1858,6 +1862,9 @@ function renderAuth() {
   const m = authMode;
   $('#aTitle').textContent = t({ login: 'aLoginT', signup: 'aSignupT', forgot: 'aForgotT', newpass: 'aNewPassT' }[m]);
   $('#aBizRow').hidden = m !== 'signup';
+  $('#aNote').hidden = m === 'newpass';
+  $('#aPhoneRow').hidden = m !== 'signup';
+  $('#aPhone').required = m === 'signup';
   $('#aEmailRow').hidden = m === 'newpass';
   $('#aPassRow').hidden = m === 'forgot';
   $('#aEmail').required = m !== 'newpass';
@@ -1881,7 +1888,9 @@ $('#authForm').addEventListener('submit', async e => {
       if (error) throw error;
     } else if (authMode === 'signup') {
       const biz = $('#aBiz').value.trim();
-      const { data, error } = await sb.auth.signUp({ email, password: pass, options: { data: { business: biz }, emailRedirectTo: DASH_URL } });
+      const phone = $('#aPhone').value.replace(/\D/g, '').replace(/^(91|0)(?=\d{10}$)/, '');
+      if (!/^[6-9]\d{9}$/.test(phone)) throw new Error(t('aBadPhone'));
+      const { data, error } = await sb.auth.signUp({ email, password: pass, options: { data: { business: biz, phone: '+91' + phone, app: 'digital-display' }, emailRedirectTo: DASH_URL } });
       if (error) throw error;
       if (!data.session) { err.className = 'err ok'; err.textContent = t('aCheckEmail'); }
     } else if (authMode === 'forgot') {

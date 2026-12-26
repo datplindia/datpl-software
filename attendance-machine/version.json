@@ -1,8 +1,8 @@
 {
-  "version": "1.0.32",
-  "versionCode": 33,
-  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.32.apk",
-  "sha256": "5e069de79139cedb264bafcd2a8fcc0bf50573774f0a7af39df354d2b1d510f4",
-  "notes_en": "'Goodbye / Thank you' now plays from 30 minutes before the person's shift end (someone leaving 5 minutes early used to get only 'Attendance marked').",
-  "notes_hi": "'Goodbye / Thank you' अब शिफ्ट ख़त्म होने से 30 मिनट पहले से (5 मिनट पहले निकलने वाले को पहले सिर्फ़ 'Attendance marked' मिलता था)।"
+  "version": "1.0.33",
+  "versionCode": 34,
+  "url": "https://github.com/datplindia/datpl-software/raw/main/attendance-machine/SmartAttendance-1.0.33.apk",
+  "sha256": "6bddbfb1ee8d350d44020f24f61d37b6cf46a81837e08e6e0084e90647f28658",
+  "notes_en": "The machine always tells you the result: big tick on every new check-out, 'Already marked' with today's In/Out if you stand in front again, and 'Checking, hold still' until attendance is really marked. Recognition combines several frames.",
+  "notes_hi": "मशीन अब हमेशा नतीजा बताती है: हर नए check-out पर बड़ा ✓, दोबारा सामने आने पर 'Already marked' और आज का In/Out, और अटेंडेंस लगने तक 'Checking, hold still'। पहचान कई फ़्रेम मिलाकर।"
 }
